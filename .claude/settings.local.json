@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(claude plugin marketplace add https://github.com/aboul3ata/lazyweb-skill 2>&1)",
+      "Read(//c/Users/choud/.claude/plugins/cache/lazyweb/lazyweb/0.1.1/lazyweb/**)",
+      "Bash(sh --version)",
+      "Bash(curl -s -X POST https://www.lazyweb.com/mcp -H 'Authorization: Bearer 40b39677-ed2f-49e6-9ddb-9bf0b88e070b' -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"method\":\"tools/list\",\"id\":1}')",
+      "Bash(curl -s -X POST https://www.lazyweb.com/mcp -H 'Authorization: Bearer 40b39677-ed2f-49e6-9ddb-9bf0b88e070b' -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{\"jsonrpc\":\"2.0\",\"method\":\"tools/list\",\"id\":1}')",
+      "Bash(curl -s -X POST https://www.lazyweb.com/mcp -H 'Authorization: Bearer 40b39677-ed2f-49e6-9ddb-9bf0b88e070b' -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{\"jsonrpc\":\"2.0\",\"method\":\"tools/call\",\"id\":2,\"params\":{\"name\":\"lazyweb_search\",\"arguments\":{\"query\":\"pricing page\",\"limit\":3}}}')",
+      "Bash(python3 -c ' *)",
+      "Bash(py --version)",
+      "Bash(python -c \"import pdfplumber, pandas, openpyxl; print\\('core libs present'\\)\")",
+      "Bash(python -c \"import pypdf; print\\('pypdf ok'\\)\")",
+      "Bash(python -c \"import fitz; print\\('pymupdf ok'\\)\")",
+      "Bash(pip list *)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

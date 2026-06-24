@@ -1,0 +1,12 @@
+# Python
+**/__pycache__/
+*.pyc
+*.pyo
+
+# PDFs — large input files, process locally
+Inbox/
+Statements Archive/
+
+# OS
+.DS_Store
+Thumbs.db
